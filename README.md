@@ -45,11 +45,10 @@
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SyedHamzaAI&show_icons=true&theme=tokyonight&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=SyedHamzaAI&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SyedHamzaAI&show_icons=true&theme=radical" height="180" alt="SyedHamzaAI's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SyedHamzaAI&layout=compact&theme=radical" height="180" alt="Top Languages" />
+</div>
 
 ---
 
